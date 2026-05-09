@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GBULK CLICK COUNTER</title>
+    <!-- Подключаем файл со стилями (красотой), который создадим позже -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Главный заголовок -->
+        <h1>GBULK CLICK COUNTER</h1>
+        
+        <!-- Табло со счетом -->
+        <div class="counter-display">
+            <span id="score">0</span>
+        </div>
+
+        <!-- Кнопки-картинки -->
+        <div class="buttons">
+            <!-- Сначала кнопка ПЛЮС -->
+            <button id="plus-btn" class="img-btn">
+                <img src="plus.png" alt="+1">
+            </button>
+            
+            <!-- Затем кнопка МИНУС -->
+            <button id="minus-btn" class="img-btn">
+                <img src="minus.png" alt="-1">
+            </button>
+        </div>
+
+        <!-- Кнопка сброса -->
+        <button id="reset-btn" class="reset-btn">RESET SCORE</button>
+    </div>
+
+    <!-- Скрытый блок для картинки скримера -->
+    <div id="screamer-container" class="hidden">
+        <img src="screamer.png" alt="Screamer">
+    </div>
+
+<!-- Скрытый аудиоплеер для звука скримера (на 500) -->
+    <audio id="screamer-sound" src="screamer.mp3"></audio>
+    
+    <!-- НОВЫЙ скрытый аудиоплеер для звука мемов -->
+    <audio id="meme-sound" src="meme_sound.mp3"></audio>
+
+    <!-- Подключаем файл со скриптами (логикой), который тоже скоро напишем -->
+    <script src="script.js"></script>
+</body>
+</html>

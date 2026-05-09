@@ -1,0 +1,133 @@
+/* Общие настройки страницы */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-image: url('bg.jpg'); /* Твой фон */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    user-select: none; /* Запрещаем выделение текста при быстрых кликах */
+}
+
+/* Блок по центру, чтобы текст хорошо читался поверх любого фона */
+.container {
+    background: rgba(0, 0, 0, 0.7); 
+    padding: 40px 60px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.8);
+}
+
+/* Название кликера */
+h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    text-shadow: 3px 3px 6px #000;
+    color: #ffaa00; /* Крутой оранжево-желтый цвет */
+}
+
+/* Цифра счета */
+.counter-display {
+    font-size: 6rem;
+    font-weight: bold;
+    margin: 20px 0;
+    text-shadow: 3px 3px 6px #000;
+}
+
+/* Расположение кнопок +1 и -1 */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+/* Настройка самих кнопок-картинок */
+.img-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    transition: transform 0.1s; /* Плавность для эффекта клика */
+}
+
+.img-btn img {
+    width: 150px; /* Размер картинок +1 и -1 */
+    height: auto;
+    filter: drop-shadow(0px 5px 10px rgba(0,0,0,0.5));
+}
+
+/* Эффект вдавливания при клике */
+.img-btn:active {
+    transform: scale(0.85); 
+}
+
+.reset-btn {
+    /* 1. Уменьшаем внутренние отступы (сверху/снизу 15px, по бокам 30px) */
+    padding: 25px 15px; 
+    
+    /* 2. Делаем шрифт чуть поменьше */
+    font-size: 1.2rem; 
+    
+    font-weight: bold;
+    color: white;
+    
+    /* Настройки фона */
+    background-image: url('reset_bg.png'); 
+    background-size: 100% 100%;      
+    background-repeat: no-repeat;   
+    background-position: center;    
+    background-color: #000;         
+
+    border: 3px solid #ffffff; 
+    border-radius: 15px;
+    cursor: pointer;
+    text-shadow: 2px 2px 4px #000;
+    transition: transform 0.1s, filter 0.2s;
+    
+    display: inline-block;
+    
+    /* 3. Уменьшаем минимальную ширину кнопки */
+    min-width: 50px; 
+    
+    overflow: hidden; 
+}
+
+.reset-btn:hover {
+    filter: brightness(1.2); 
+}
+
+.reset-btn:active {
+    transform: scale(0.9); 
+}
+
+/* Скрытый контейнер для скримера на весь экран */
+#screamer-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 9999;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#screamer-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Класс, чтобы прятать скример */
+.hidden {
+    display: none !important;
+}
